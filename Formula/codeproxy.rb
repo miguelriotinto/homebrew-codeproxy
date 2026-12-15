@@ -4,10 +4,10 @@ class Codeproxy < Formula
   # Prebuilt universal macOS binary. The source repository is private and
   # Homebrew fetches anonymously, so the formula installs a compiled artifact
   # published to this public tap rather than building from source.
-  url "https://github.com/miguelriotinto/homebrew-codeproxy/releases/download/v0.4.2/codeproxy-0.4.2.tar.gz"
-  # Homebrew infers the version from the `v0.4.2` segment of the URL, so an
+  url "https://github.com/miguelriotinto/homebrew-codeproxy/releases/download/v0.5.0/codeproxy-0.5.0.tar.gz"
+  # Homebrew infers the version from the `v0.5.0` segment of the URL, so an
   # explicit `version` would only be a second place for it to go stale.
-  sha256 "7ebf4473fa7137f68cb338a0659b9ed247df061f75f69d3055a5909f43be737e"
+  sha256 "d84c90985947c5233c1203dc0e8a332974d44fd0177e73427536ec27d6e3aef9"
   license "MIT"
 
   depends_on :macos
